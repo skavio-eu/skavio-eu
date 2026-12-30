@@ -48,3 +48,9 @@ Free discovery; paid calls require a **wallet-enabled x402 client**. Standard MC
 > **Payment safety:** native Circle USDC is network-specific. A verified blockchain transfer record is not a legal identification or a tax invoice. Customers approve all wallet transfers themselves. No claim of independently completed merchant mainnet acceptance or guaranteed earnings is made.
 
 Skavio LLC · [getskavio.com](https://getskavio.com/?utm_source=github&utm_medium=profile&utm_campaign=usdc_launch_20261023)
+
+## Skavio links
+
+- Website: [getskavio.com](https://getskavio.com/?utm_source=github&utm_medium=readme)
+- German-language document tools: [dokutakt.de](https://dokutakt.de/?utm_source=github&utm_medium=readme)
+- Articles: [DEV](https://dev.to/skavioeu) · [Medium](https://medium.com/@skavioeu)
